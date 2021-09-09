@@ -25,15 +25,15 @@ The software was validated on:
     cd openvino
     git submodule update --init --recursive
     ```
-    (Optional) In case you meet network issue for procedure above in PRC, 
-    you may use `submodule_update_with_gitee.sh` in scripts folder to clone submoudule
-    with gitee mirror instead.
+    (Optional) If you meet network issue in PRC, you may use `submodule_update_with_gitee.sh`
+    in scripts folder to clone submodules with gitee mirrors instead.
     ```sh
     chmod +x ./scripts/submodule_update_with_gitee.sh
     ```
     ```sh
     ./scripts/submodule_update_with_gitee.sh
     ```
+
 2. Install build dependencies using the `install_build_dependencies.sh` script in the
    project root folder.
    ```sh
