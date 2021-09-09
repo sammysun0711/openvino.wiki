@@ -26,7 +26,7 @@ The software was validated on:
     git submodule update --init --recursive
     ```
     (Optional) If you meet network issue in PRC, you may use `submodule_update_with_gitee.sh`
-    in scripts folder to clone submodules with gitee mirrors instead.
+    in scripts folder to clone submodules with gitee mirrors instead:
     ```sh
     chmod +x ./scripts/submodule_update_with_gitee.sh
     ```
