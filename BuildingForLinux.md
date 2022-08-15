@@ -4,7 +4,7 @@ The software was validated on:
 - Ubuntu\* 16.04 (64-bit) with default GCC\* 5.4.0
 - Ubuntu\* 18.04 (64-bit) with default GCC\* 7.5.0
 - Ubuntu\* 20.04 (64-bit) with default GCC\* 9.3.0
-- CentOS\* 7.6 (64-bit) with default GCC\* 4.8.5
+- [Build OpenVINO with CentOS\* 7.6 (64-bit) with devtoolset](https://github.com/sammysun0711/openvino/wiki/Building-on-CentOS-7.6)
 
 ## Table of content:
 
@@ -101,7 +101,6 @@ You can use the following additional build options:
 - nGraph-specific compilation options:
   `-DNGRAPH_ONNX_IMPORT_ENABLE=ON` enables the building of the nGraph ONNX importer.
   `-DNGRAPH_DEBUG_ENABLE=ON` enables additional debug prints.
-
 
 [CMake]:https://cmake.org/download/
 [Install Intel® Graphics Compute Runtime for OpenCL™ Driver package 19.41.14441]:https://github.com/intel/compute-runtime/releases/tag/19.41.14441
