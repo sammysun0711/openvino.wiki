@@ -4,7 +4,7 @@ The software was validated on:
 - Ubuntu\* 16.04 (64-bit) with default GCC\* 5.4.0
 - Ubuntu\* 18.04 (64-bit) with default GCC\* 7.5.0
 - Ubuntu\* 20.04 (64-bit) with default GCC\* 9.3.0
-- [Build OpenVINO with CentOS\* 7.6 (64-bit) with devtoolset](https://github.com/sammysun0711/openvino/wiki/Building-on-CentOS-7.6)
+- [Build OpenVINO with CentOS\* 7.6 (64-bit) with devtoolset](https://github.com/sammysun0711/openvino/wiki/Building-OpenVINO-on-CentOS-7-Guide)
 
 ## Table of content:
 
