@@ -51,15 +51,15 @@ pip install -U pip wheel setuptools cython patchelf
 Clone openvino and update submodule
 ```
 git clone https://github.com/openvinotoolkit/openvino.git
-cd openvino && git submodule update --init –recursive
+cd openvino && git submodule update --init --recursive
 ```
 Create build and install directory
 ```
-mkdir build && mkdir install && cd build
+mkdir build && mkdir openvino_dist && cd build
 ```
 Build OpenVINO with CMake
 ```
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../install -DENABLE_SYSTEM_TBB=OFF \
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../openvino_dist -DENABLE_SYSTEM_TBB=OFF \
       -DENABLE_OPENCV=OFF -DENABLE_INTEL_GNA=OFF -DENABLE_INTEL_MYRIAD_COMMON=OFF \
       -DTREAT_WARNING_AS_ERROR=OFF -DENABLE_PYTHON=ON -DENABLE_WHEEL=ON \
       -DPYTHON_EXECUTABLE=`which python3.6` \
@@ -70,7 +70,7 @@ make install
 ```
 Install built python wheel for OpenVINO runtime and OpenVINO-dev tools
 ```
-pip install ../install/tools/openvino*.whl
+pip install <openvino_repo>/openvino_dist/tools/openvino*.whl
 ```
 
 ## 3. Quick test for built openvino runtime and openvino-dev tools
