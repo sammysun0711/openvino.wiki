@@ -3,7 +3,7 @@ CentOS 7 as one of the most popular Linux distributions, is widely adopted by de
 
 However, CentOS 7 default GCC 4.8.5 and CMake 2.8.12 does not meet the OpenVINO [software requirement](https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux#software-requirements) for building on Linux system.
 
-In this guide, we will show how to build OpenVINO on CentOS 7.6 (64 bit) using custom GCC 8.3.1, CMake 3.18.4, and Python 3.6. 
+In this guide, we will show how to build OpenVINO on CentOS 7.6 (64 bit) using custom GCC 8.3.1, CMake 3.18.4, and Python 3.7. 
 
 User may choose other GCC, CMake, and Python version that meets [software requirement](https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux#software-requirements) for building OpenVINO on Linux system.
 
@@ -40,8 +40,8 @@ sudo chmod +x Miniconda3-latest-Linux-x86_64.sh
 ```
 Create and enable python virtual environment via miniconda3
 ```
-conda create -n ov_py36 python=3.6 -y
-conda activate ov_py36
+conda create -n ov_py37 python=3.7 -y
+conda activate ov_py37
 ```
 Install python dependency for building python wheel
 ```
@@ -59,18 +59,18 @@ mkdir build && mkdir openvino_dist && cd build
 ```
 Build OpenVINO with CMake
 ```
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../openvino_dist -DENABLE_SYSTEM_TBB=OFF \
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=../openvino_dist \
       -DENABLE_OPENCV=OFF -DENABLE_INTEL_GNA=OFF -DENABLE_INTEL_MYRIAD_COMMON=OFF \
       -DTREAT_WARNING_AS_ERROR=OFF -DENABLE_PYTHON=ON -DENABLE_WHEEL=ON \
-      -DPYTHON_EXECUTABLE=`which python3.6` \
-      -DPYTHON_LIBRARY=~/miniconda3/envs/ov_py36/lib/libpython3.6m.so \
-      -DPYTHON_INCLUDE_DIR=~/miniconda3/envs/ov_py36/include/python3.6m  ..
+      -DPYTHON_EXECUTABLE=`which python3.7` \
+      -DPYTHON_LIBRARY=~/miniconda3/envs/ov_py37/lib/libpython3.7m.so \
+      -DPYTHON_INCLUDE_DIR=~/miniconda3/envs/ov_py37/include/python3.7m  ..
 make --jobs=$(nproc --all)
 make install
 ```
 Install built python wheel for OpenVINO runtime and OpenVINO-dev tools
 ```
-pip install <openvino_repo>/openvino_dist/tools/openvino*.whl
+python3 -m pip install openvino-dev --find-links=<openvino_repo>/openvino_dist/tools // openvino and openvino-dev 2021.4.2 installed, need to figure out why openvino-2022.3.0 is missing in <openvino_repo>/openvino_dist/tools
 ```
 
 ## 3. Quick test for built openvino runtime and openvino-dev tools
