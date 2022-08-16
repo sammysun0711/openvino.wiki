@@ -3,7 +3,7 @@ CentOS 7 as one of the most popular Linux distributions, is widely adopted by de
 
 However, CentOS 7.6 (64-bit) default GCC 4.8.5 and CMake 2.8.12.2 does not meet the OpenVINO [software requirement](https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux#software-requirements) for building on Linux system.
 
-In this guide, we will show how to build OpenVINO on CentOS 7.6 (64 bit) using custom GCC 8.3.1, CMake 3.18.4, and Python 3.6.
+In this guide, we will show how to build OpenVINO on CentOS 7.6 (64 bit) using custom GCC 8.3.1, CMake 3.18.4, and Python 3.6. 
 
 User may choose other GCC, CMake, and Python version that meets [software requirement](https://github.com/openvinotoolkit/openvino/wiki/BuildingForLinux#software-requirements) for building OpenVINO on Linux system.
 
