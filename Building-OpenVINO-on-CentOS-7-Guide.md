@@ -53,7 +53,7 @@ Clone openvino and update submodule
 git clone https://github.com/openvinotoolkit/openvino.git
 cd openvino && git submodule update --init --recursive
 ```
-Create build and install directory
+Create build and openvino_dist directory
 ```
 mkdir build && mkdir openvino_dist && cd build
 ```
