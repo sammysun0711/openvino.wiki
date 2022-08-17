@@ -50,7 +50,7 @@ Clone openvino and update submodule
 git clone https://github.com/openvinotoolkit/openvino.git
 cd openvino && git submodule update --init --recursive
 ```
-Install python dependency for building python wheel
+Install python dependency for building python wheels
 ```sh
 python3 -m pip install -U pip 
 python3 -m pip install -r ./src/bindings/python/src/compatibility/openvino/requirements-dev.txt
