@@ -73,7 +73,7 @@ make install
 ```
 Install built python wheel for OpenVINO runtime and OpenVINO-dev tools
 ```sh
-python3 -m pip install openvino-dev --find-links=<openvino_repo>/openvino_dist/tools
+python3 -m pip install openvino-dev --find-links <openvino_repo>/openvino_dist/tools
 ```
 
 ## 3. Quick test for built openvino runtime and openvino-dev tools
